@@ -70,16 +70,11 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 /* Featured project */
 .project{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .preview{background:var(--tint);padding:28px;display:flex;flex-direction:column;justify-content:center;gap:12px}
-.browser{background:#2a1c13;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(0,0,0,.55);color:#f7e9cf}
-.browser .bar{display:flex;gap:6px;padding:10px 12px;background:#1d130d}
-.browser .bar i{width:9px;height:9px;border-radius:50%;background:#5b4636;display:block}
-.browser .bar em{margin-left:10px;font-style:normal;font-size:12px;color:#c7ab86;letter-spacing:.02em}
-.browser .scr{padding:26px 22px 22px}
-.browser h4{margin:0 0 8px;font-family:var(--display);font-size:26px;line-height:1.05;color:#f4c36b}
-.browser p{font-size:13px;color:#e6d2ae;max-width:24em}
-.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
-.levels div{border:1px solid #6a4f3a;border-radius:10px;padding:10px 8px;font-size:12px;text-align:center;color:#f7e9cf}
-.levels b{display:block;font-size:13px;color:#f4c36b}
+.browser{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(0,0,0,.55);border:1px solid var(--line)}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#ece6da}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#c9bfae;display:block}
+.browser .bar em{margin-left:10px;font-style:normal;font-size:12px;color:#6b5d4c;letter-spacing:.02em}
+.browser img{display:block;width:100%;height:auto}
 .caption{font-size:13px;color:var(--muted)}
 .proj-body{padding:32px 32px 30px;display:flex;flex-direction:column;gap:14px}
 .tag{font-size:13px;font-weight:600;color:var(--accent);background:var(--tint);padding:4px 10px;border-radius:999px;align-self:flex-start}
@@ -175,20 +170,12 @@ footer{padding:28px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
       </div>
 
       <article class="project">
-        <div class="preview" aria-hidden="true">
+        <div class="preview">
           <div class="browser">
             <div class="bar"><i></i><i></i><i></i><em>jointheline.se</em></div>
-            <div class="scr">
-              <h4>Linedance med countrykänsla</h4>
-              <p>Nybörjar- och fortsättningskurser, privata lektioner och event i Falkenberg.</p>
-              <div class="levels">
-                <div><b>Nashville</b>Beginner</div>
-                <div><b>Texas</b>Intermediate</div>
-                <div><b>Alabama</b>Advanced</div>
-              </div>
-            </div>
+            <img src="assets/jointheline-start.jpg" width="1100" height="702" alt="Startsidan på jointheline.se med rubriken Linedance med countrykänsla och en bild från en lektion." loading="lazy">
           </div>
-          <p class="caption">Schematisk bild av sidans struktur.</p>
+          <p class="caption">Startsidan på jointheline.se.</p>
         </div>
         <div class="proj-body">
           <span class="tag">Publicerad 1 december 2026</span>
