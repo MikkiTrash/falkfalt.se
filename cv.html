@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Martin Falkfält</title>
+<meta name="description" content="CV för Martin Falkfält: affärsutveckling och digitalisering, tech, verksamhet och ledarskap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Samma designspråk som portföljen: lugn, redaktionell, grön accent. Layout: smal kolumn med årtal i vänsterspalt. */
+:root{
+  --bg:#f3f5f1; --surface:#ffffff; --ink:#15211c; --muted:#55655d;
+  --line:#d9e0da; --accent:#1f6f54; --accent-ink:#ffffff; --tint:#e4eee8;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Public Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a15; --surface:#16241d; --ink:#e8efe9; --muted:#9fb2a7;
+    --line:#28392f; --accent:#5fc79b; --accent-ink:#0b1a13; --tint:#1b2d24;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1a15; --surface:#16241d; --ink:#e8efe9; --muted:#9fb2a7;
+  --line:#28392f; --accent:#5fc79b; --accent-ink:#0b1a13; --tint:#1b2d24;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{white-space:nowrap;font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:999px}
+nav a:hover{background:var(--tint);color:var(--ink)}
+.hero{padding:64px 0 44px}
+.kicker{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:700;letter-spacing:-.025em;margin:14px 0 14px}
+.hero .sub{font-size:clamp(18px,2.2vw,21px);color:var(--muted)}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.contact a,.contact span{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;color:var(--ink);text-decoration:none;font-weight:500}
+.contact a:hover{border-color:var(--accent)}
+.contact small{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+section{padding:52px 0;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:26px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em}
+.profile{font-size:clamp(18px,2vw,20px);max-width:44em}
+.job{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.job:first-child{padding-top:0}
+.job:last-child{border-bottom:0;padding-bottom:0}
+.job .yr{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:500;padding-top:4px}
+.job h3{font-size:22px;letter-spacing:-.01em;margin-bottom:4px}
+.job .co{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:10px}
+.job p+p{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.chips li{font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:3px 11px;border-radius:999px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.col{padding-top:16px;border-top:3px solid var(--accent)}
+.col h3{font-size:20px;margin-bottom:8px}
+.col p{color:var(--muted);font-size:15.5px}
+.edu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px}
+.edu li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.edu b{display:block;font-family:var(--display);font-size:18px;letter-spacing:-.01em}
+.edu span{color:var(--muted);font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.two h3{font-size:22px;margin-bottom:10px}
+.two p,.two li{color:var(--muted)}
+.two ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.two li::marker{color:var(--accent)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent);background:transparent}
+footer{padding:28px 0 56px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+@media (max-width:860px){.cols{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr;gap:28px}}
+@media (max-width:640px){
+  .job{grid-template-columns:1fr;gap:4px}
+  .cols,.edu{grid-template-columns:1fr}
+  .hero{padding-top:40px}
+}
+@media (max-width:520px){
+  .top .wrap{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;gap:4px}
+  nav{gap:2px;margin-left:-9px}
+  nav a{padding:6px 9px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#111;--muted:#444;--line:#ccc}
+  header.top,.cta,nav{display:none}
+  body{font-size:11.5pt}
+  section{padding:18px 0;break-inside:avoid}
+  .job{break-inside:avoid}
+  .hero{padding:0 0 16px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">Martin Falkfält</a>
+    <nav aria-label="Huvudmeny">
+      <a href="./">Portfolio</a>
+      <a href="#erfarenhet">Erfarenhet</a>
+      <a href="#kompetens">Kompetens</a>
+      <a href="#utbildning">Utbildning</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <p class="kicker">Curriculum Vitae</p>
+      <h1>Martin Falkfält</h1>
+      <p class="sub">Affärsutveckling &amp; digitalisering: Tech · Verksamhet · Ledarskap</p>
+      <ul class="contact">
+        <li><a href="mailto:martinfalkfelt@hotmail.com"><small>E-post</small> martinfalkfelt@hotmail.com</a></li>
+        <li><a href="tel:+46705580413"><small>Telefon</small> 0705-58 04 13</a></li>
+        <li><span><small>Ort</small> Falkenberg / Göteborg</span></li>
+        <li><a href="https://www.linkedin.com/in/martin-falkfält"><small>LinkedIn</small> martin-falkfält</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="profil">
+    <div class="wrap">
+      <div class="sec-head"><h2>Profil</h2></div>
+      <p class="profile">Jag befinner mig i skärningspunkten mellan tech och människor, och det är precis där jag vill vara. Med över 15 års erfarenhet inom digitalisering, verksamhetsutveckling och affär kombinerar jag teknisk bakgrund med djup verksamhetsförståelse, brett nätverk och ett genuint driv att optimera och skapa värde för både företag och människor. Jag fördjupar mig aktivt inom AI och omsätter det i praktiken, för smartare lösningar, effektivare processer och konkret värde. Jag drivs av att bygga, skapa och utveckla: verksamheter, produkter, relationer och affärer.</p>
+    </div>
+  </section>
+
+  <section id="erfarenhet">
+    <div class="wrap">
+      <div class="sec-head"><h2>Erfarenhet</h2></div>
+      <article class="job">
+        <div class="yr">2025 – nu</div>
+        <div>
+          <h3>Affärsutvecklande säljare &amp; Produktsamordnare</h3>
+          <p class="co">OnTag AB, Caddies Europe-koncernen</p>
+          <p>Var med och sålde OnTag till Caddies Europe 2024, varefter produkten blev ett eget bolag i koncernen. Ansvarar för affärsutveckling och försäljning mot golfklubbar, partners och återförsäljare. I praktiken har rollen växt långt utöver titeln: teknisk kontaktperson mot SGF, Incident Manager, effektivisering av arbetssätt, produktutveckling, leverantörskoordinering och projektledning.</p>
+          <ul class="chips"><li>B2B-försäljning</li><li>Affärsutveckling</li><li>Projektledning</li><li>Produktsamordning</li><li>Incidenthantering</li><li>SGF</li><li>Leverantörskontakter</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="yr">2021 – 2025</div>
+        <div>
+          <h3>Affärsverksamhetsansvarig, Golf (L6)</h3>
+          <p class="co">TietoEvry</p>
+          <p>Ansvarade för hela golfaffären inom TietoEvry med personalansvar och fullt resultatansvar. Ingick i ledningsgruppen för TietoEvry Customer Experience Sverige. Arbetade aktivt med medarbetarutveckling genom regelbundna 1-1 samtal och nära ledarskap. Produktportföljen inkluderade OnTag scorekort och ett antal digitala tjänster mot den svenska golfmarknaden. Kombinerade affärsansvar med djup produktkunskap och täta kundrelationer.</p>
+          <ul class="chips"><li>Personalansvar</li><li>Affärsansvar</li><li>Ledningsgrupp</li><li>Medarbetarutveckling</li><li>Digitala tjänster</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="yr">2015 – 2021</div>
+        <div>
+          <h3>Teknisk projektledare &amp; Systemutvecklare</h3>
+          <p class="co">Quicksearch AB, Halmstad</p>
+          <p>Arbetade med stora kunder som Tele2, Visa, Länsförsäkringar och Com Hem. Kombinerade teknisk systemutveckling (integrationer, egna produkter) med rollen som projektledare mot uppdragsgivare. Initierade och drev ett internt hälsoprojekt (QS Wellness) för medarbetarnas välmående.</p>
+          <ul class="chips"><li>Systemutveckling</li><li>Integrationer</li><li>Projektledning</li><li>C# / .NET</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="yr">2012 – 2019</div>
+        <div>
+          <h3>Personlig tränare &amp; Kostrådgivare</h3>
+          <p class="co">TK Kroppskontroll / Strandhälsan AB, parallellt</p>
+          <p>Certifierad crossfit-instruktör och personlig tränare med inriktning mot styrke- och konditionsträning. Diplomerad kostrådgivare. Tränade grupper och individer och var delaktig i framtagningen av Strandhälsans program Kom i form. Praktisk erfarenhet av ledarskap, motivation och beteendeförändring.</p>
+          <ul class="chips"><li>Coaching</li><li>Ledarskap</li><li>Crossfit</li><li>Kost &amp; hälsa</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="yr">2008 – 2015</div>
+        <div>
+          <h3>Systemutvecklare, Produktansvarig &amp; Verksamhetskonsult</h3>
+          <p class="co">EVRY One Halmstad AB (f.d. Systeam)</p>
+          <p>Bred roll med systemutveckling i .NET, produktägarskap, projektledning och verksamhetskonsulting mot den svenska golfmarknaden. Agerade länk mellan kunder, säljare och utvecklare och byggde förmågan att se helheten från beställning till leverans. Representerade företaget på mässor och events.</p>
+          <ul class="chips"><li>.NET / C#</li><li>Produktägarskap</li><li>Golfmarknaden</li><li>Kundrelationer</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="yr">1997 – 2005</div>
+        <div>
+          <h3>Produktion, Logistik &amp; Verkstad</h3>
+          <p class="co">Carlsberg Sverige AB (f.d. Falcon), Falkenberg</p>
+          <p>Började som 16-åring på tomgodsavdelningen. Följde med pappa som jobbade på Falcon, som företaget hette då. Sommarjobb blev fast anställning och jag roterade genom tappning, lager, logistik och verkstad. Stannade fram till att jag tog tjänstledigt för att läsa systemutveckling 2005.</p>
+          <ul class="chips"><li>Produktion</li><li>Logistik</li><li>Verkstad</li><li>Lager &amp; tomgods</li><li>Truckförare</li></ul>
+        </div>
+      </article>
+      
+    </div>
+  </section>
+
+  <section id="kompetens">
+    <div class="wrap">
+      <div class="sec-head"><h2>Kompetenser</h2></div>
+      <div class="cols"><div class="col"><h3>Affär &amp; försäljning</h3><p>B2B-försäljning, affärsutveckling, kundrelationer, förhandling, CRM, budgetansvar</p></div><div class="col"><h3>Tech &amp; produkt</h3><p>C# / .NET, REST API, integrationer, produktsamordning, QA, incidenthantering, SaaS, Jira, Freshdesk, AI-verktyg (Claude, Copilot, ChatGPT)</p></div><div class="col"><h3>Bransch</h3><p>Processutveckling, digitala tjänster, B2C/B2B-verksamhet, Tech</p></div><div class="col"><h3>Ledarskap</h3><p>Personalansvar, projektledning, coachning, tvärfunktionellt samarbete</p></div></div>
+    </div>
+  </section>
+
+  <section id="utbildning">
+    <div class="wrap">
+      <div class="sec-head"><h2>Utbildning &amp; certifikat</h2></div>
+      <ul class="edu"><li><b>Systemutvecklare .NET</b><span>Ljud &amp; Bildskolan, Varberg, 2005–2007</span></li><li><b>AI For Everyone</b><span>Coursera / DeepLearning.AI (Andrew Ng), 2026</span></li><li><b>Praktisk projektstyrning PPS steg 1</b><span>2015</span></li><li><b>Crossfit Level 1 Trainer</b><span>Certifierad instruktör, 2013</span></li><li><b>Diplomerad kostrådgivare</b><span>Kost, hälsa &amp; prestation</span></li><li><b>Eleiko Strength Coach Level 1</b><span>Olympiska lyft, 2012</span></li></ul>
+    </div>
+  </section>
+
+  <section id="mer">
+    <div class="wrap">
+      <div class="two">
+        <div>
+          <h3>Sport &amp; intressen</h3>
+          <p>Golf · Padel · Fotboll · Crossfit · Traillöpning · Personlig utveckling</p>
+        </div>
+        <div>
+          <h3>Nätverk &amp; branschnärvaro</h3>
+          <ul>
+            <li>Väletablerat nätverk inom näringslivet i Halland</li>
+            <li>Etablerade relationer med SGF och god kännedom om golfens digitala ekosystem</li>
+            <li>Brett kontaktnät bland golfklubbar, anläggningar och leverantörer</li>
+            <li>Intresserad av samarbeten där tech möter människor, med organisationer som vill utvecklas och digitalisera.</li>
+          </ul>
+          <div class="cta">
+            <a class="btn primary" href="https://www.linkedin.com/in/martin-falkfält">Se LinkedIn-profil</a>
+            <a class="btn ghost" href="./">Se portfolion</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="wrap">
+  <footer>
+    <span>Martin Falkfält, Falkenberg</span>
+    <span>falkfalt.se</span>
+  </footer>
+</div>
+</body>
+</html>
